@@ -1,3 +1,4 @@
+// John Fofie JNR | 22494580 | Question 4
 public abstract class Notification {
     protected String recipient;
     protected String message;

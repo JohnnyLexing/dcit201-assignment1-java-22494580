@@ -1,3 +1,4 @@
+// John Fofie JNR | 22494580 | Question 4
 public class SmsNotification extends Notification implements Schedulable {
     public SmsNotification(String recipient, String message) {
         super(recipient, message);

@@ -1,3 +1,4 @@
+// John Fofie JNR | 22494580 | Question 4
 import java.util.List;
 
 public class NotificationService {
