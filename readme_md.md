@@ -45,22 +45,58 @@ java NotificationTest
 
 ### Question 1 Output (`WalletTest`)
 ```text
-[Paste the console output from running `java WalletTest` here]
+Initial balance: GHS 500.0
+Deposit successful: true
+Balance after deposit: GHS 700.0
+Wrong-PIN withdrawal successful: false
+Withdrawal successful: true
+Transfer successful: true
+Sender balance: GHS 450.0
+Recipient balance: GHS 150.0
+Transaction count: 3
+Daily total: GHS 250.0
+PIN change successful: true
 ```
 
 ### Question 2 Output (`VehicleTest`)
 ```text
-[Paste the console output from running `java VehicleTest` here]
+Trotro GT-1001-24
+Registration: GT-1001-24
+Fare for 20.0 km: GHS 50.00
+Taxi TX-2002-24
+Registration: TX-2002-24
+Fare for 20.0 km: GHS 100.00
+IntercityBus IC-3003-24
+Registration: IC-3003-24
+Fare for 20.0 km: GHS 70.00
+VipBus VIP-4004-24
+Registration: VIP-4004-24
+Fare for 20.0 km: GHS 120.00
 ```
 
 ### Question 3 Output (`PayrollTest`)
 ```text
-[Paste the console output from running `java PayrollTest` here]
+Employee [EMP001] Ama Mensah - Pay: GHS 2500.00
+Hourly Employee [EMP002] Kwame Asare - Pay: GHS 950.00
+Commission Employee [EMP003] Akua Boateng - Pay: GHS 4000.00
+Intern [EMP004] Yaw Owusu - Pay: GHS 800.00
+Ama Mensah default bonus: GHS 250.00
+Kwame Asare default bonus: GHS 95.00
+Akua Boateng default bonus: GHS 400.00
+Yaw Owusu default bonus: GHS 80.00
+Custom 15% bonus for Ama: GHS 375.00
+Total payroll: GHS 8250.00
 ```
 
 ### Question 4 Output (`NotificationTest`)
 ```text
-[Paste the console output from running `java NotificationTest` here]
+Sending SMS notification to +233501234567: Your transfer was successful.
+Sending Email notification to student@example.com: Welcome to DCIT 201.
+Sending Push notification to device-123: You have a new message.
+Scheduled SMS for 2026-12-24 09:00 to +233501234567
+Scheduled Email for 2026-12-24 10:30 to student@example.com
+Total cost: GHS 0.08
+Sent notifications: 3
 ```
 
 ---
@@ -111,5 +147,5 @@ Vehicle
 
 ## AI Tool Usage Statement
 
-* **Did I use an AI tool?** [Yes / No]
-* **How it was used:** [e.g., I used an AI tool to help structure this README template and clarify OOP concepts/compiler errors, but wrote and tested the Java code myself.]
+* **Did I use an AI tool?** Yes
+* **How it was used:** I used an AI tool to help me with the folder structure and to draft the README. It also helped explain some code concepts, but did not write the code for me.
