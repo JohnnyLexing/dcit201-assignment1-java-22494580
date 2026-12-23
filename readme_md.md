@@ -101,7 +101,7 @@ Sent notifications: 3
 
 ---
 
-## Written Answers ("In your README")
+## Written Answers 
 
 ### Question 1: Encapsulation
 * **Why there is no `setBalance()` and no `getPin()`:**
